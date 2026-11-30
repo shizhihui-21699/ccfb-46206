@@ -1,0 +1,4 @@
+# 运行期数据(SQLite、日志、测试标记)不入库
+/data/
+# 本地配置
+/config/app.php
